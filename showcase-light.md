@@ -31,7 +31,7 @@ Environment: **a historic low** for Amazon clearcutting, confirmed by satellite 
 
 > "Every hectare spared now is one less to account for later."
 
-> [!note] <span class="material-icons mi-fuchsia">lightbulb</span> Did you know?
+> [!note] <span class="material-icons mi-tomato">lightbulb</span> Did you know?
 > Deforestation alerts fell to just 1,325 km² between August and January — the lowest six-month total since satellite tracking began in 2014.
 
 ## Contents
@@ -50,4 +50,4 @@ cities.forEach((c) => console.log(c));
 
 ---
 
-<sub>**tbdl** theme demo — Merriweather + Oswald, yellow + fuchsia accents, <span class="material-icons mi-fuchsia" style="font-size:0.9em">push_pin</span> Material icons. Open in **light mode** for the `screenshot-light.png` capture.</sub>
+<sub>**tbdl** theme demo — Merriweather + Oswald, yellow + tomato red accents, <span class="material-icons mi-tomato" style="font-size:0.9em">push_pin</span> Material icons. Open in **light mode** for the `screenshot-light.png` capture.</sub>

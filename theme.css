@@ -13,7 +13,7 @@ settings:
   TBDL — Obsidian theme (v2)
   Editorial news-magazine look: Merriweather (body) + Oswald (headings),
   signature yellow accent (#FFE200) for editorial rules/dividers and a
-  fuchsia accent (#e5006f) for interactive/highlight elements — buttons,
+  tomato red accent (#e0301e) for interactive/highlight elements — buttons,
   toggles, tags, checked tasks, H3 — a drop-cap on the first paragraph
   (colored to match the surrounding text), generous line-height, styled
   lists, blockquotes, links and code. Dark mode is a first-class palette
@@ -45,10 +45,18 @@ body {
   --tdl-ink-soft: #3c3b3b;
   --tdl-blue: #0e1e3d;
   --tdl-red: #e85959;
-  --tdl-fuchsia: #e5006f;
+  --tdl-tomato: #e0301e;
+  /* Former name of the accent, kept so notes using .mi-fuchsia or var(--tdl-fuchsia) keep working. */
+  --tdl-fuchsia: var(--tdl-tomato);
+
+  /* Checked checkboxes everywhere (Live Preview, reading view, settings). */
+  --checkbox-color: var(--tdl-tomato);
+  --checkbox-color-hover: #c4271a;
+  --checkbox-border-color-hover: var(--tdl-tomato);
+  --checkbox-marker-color: #fff;
 
   /* Live Preview bullet dot (.list-bullet::after). Obsidian defaults it
-     to var(--text-accent); black in light mode per request, and fuchsia
+     to var(--text-accent); black in light mode per request, and tomato red
      in dark mode since black would vanish against the dark background. */
   --tdl-bullet-bg: var(--tdl-ink);
 
@@ -87,7 +95,7 @@ body {
 
   --heading-font: "Oswald", Arial, sans-serif;
   --blockquote-border: var(--tdl-yellow);
-  --tag-background: var(--tdl-fuchsia);
+  --tag-background: var(--tdl-tomato);
   --tag-color: #fff;
 }
 
@@ -103,7 +111,7 @@ body {
   --text-accent: #ffd84d;
   --text-selection: rgba(255, 216, 77, 0.28);
 
-  --tdl-bullet-bg: var(--tdl-fuchsia);
+  --tdl-bullet-bg: var(--tdl-tomato);
 
   --interactive-normal: #20252b;
   --interactive-hover: #2a3038;
@@ -344,7 +352,7 @@ a.external-link {
 
 /* Live Preview bullet dot (edit mode). Obsidian defaults this to
    var(--text-accent); we pin it explicitly instead — black in light mode,
-   fuchsia in dark mode via --tdl-bullet-bg (see root vars). */
+   tomato red in dark mode via --tdl-bullet-bg (see root vars). */
 .markdown-source-view .list-bullet::after,
 .cm-line .list-bullet::after {
   background-color: var(--tdl-bullet-bg);
@@ -357,8 +365,8 @@ a.external-link {
   margin-right: 0.5em;
 }
 .markdown-preview-view .task-list-item.is-checked .task-list-item-checkbox {
-  background: var(--tdl-fuchsia);
-  border-color: var(--tdl-fuchsia);
+  background: var(--tdl-tomato);
+  border-color: var(--tdl-tomato);
 }
 
 /* ------------------------------------------------------------ BLOCKQUOTE -- */
@@ -675,7 +683,8 @@ body.tbdl-lucide .callout[data-callout="check"]    .callout-icon::before, body.t
 .material-icons.mi-xl { font-size: 2.5em; }
 .material-icons.mi-yellow { color: var(--tdl-yellow); }
 .material-icons.mi-blue   { color: var(--tdl-blue); }
-.material-icons.mi-fuchsia { color: var(--tdl-fuchsia); }
+.material-icons.mi-tomato { color: var(--tdl-tomato); }
+.material-icons.mi-fuchsia { color: var(--tdl-tomato); } /* former name */
 .material-icons.mi-muted  { color: var(--text-muted); }
 .material-icons.mi-accent { color: var(--text-accent); }
 

@@ -1,23 +1,24 @@
 # tbdl — Obsidian theme
 
-An editorial news-magazine theme for Obsidian. Serif body type (Merriweather), condensed sans headings (Oswald), a signature yellow accent, a fuchsia interactive accent, a drop-cap on the first paragraph (colored to match the surrounding text), styled lists, blockquotes, code, tables and callouts. Ships with the Google Material Icons font for use in notes, plus a dedicated dark palette.
+An editorial news-magazine theme for Obsidian. Serif body type (Merriweather), condensed sans headings (Oswald), a signature yellow accent, a tomato red interactive accent, a drop-cap on the first paragraph (colored to match the surrounding text), styled lists, blockquotes, code, tables and callouts. Ships with the Google Material Icons font for use in notes, plus a dedicated dark palette.
 
 ## What's new
 
+- **v2.3.0 — tomato red accent.** The interactive accent is now tomato red (`#e0301e`) instead of fuchsia: checked checkboxes everywhere (Live Preview, reading view, settings), tags, the dark-mode bullet dot and `.mi-tomato` icons. `.mi-fuchsia` and `var(--tdl-fuchsia)` still work and now give the same red.
 - **v2.0.3 — CSS-lint cleanup.** Dropped `text-underline-offset` from links (Obsidian's review lint flags the `text-decoration-*` longhand family as only partially supported). The `!important` on table header/cell colors stays: it's there specifically to beat an inline style Obsidian's own core table rendering applies (column resize/sort state), which selector specificity alone can't override — removing it would bring back the black-on-dark table header bug fixed in 2.0.1.
-- **v2.0.2 — drop-cap actually renders now.** Reading view wraps every block in a `div.el-<tag>` (e.g. `div.el-p`), so the old `.markdown-preview-section > p:first-of-type` selector never matched — the drop-cap never appeared in a real vault, only in mockups. Fixed with a selector that finds the first paragraph wrapper regardless of preceding headings, and recolored it to follow the body text (black in light mode, near-white in dark) instead of a fixed fuchsia tint.
-- **Fuchsia accent** (`#e5006f`): the interactive color — buttons, toggles, checked tasks, tags, H3 headings. Yellow stays the editorial/masthead accent (rules, dividers, H1/H2 bars).
-- **Bullet dot** in Live Preview (edit mode) is now explicitly black in light mode (was inheriting the blue `--text-accent`), and fuchsia in dark mode for visibility.
-- **Dark mode contrast pass**: fixed several elements that were unreadable or invisible in dark mode (italic text, blockquote text, text selection) and re-tuned the fuchsia tint used for on-background text so it keeps solid contrast against the dark palette.
+- **v2.0.2 — drop-cap actually renders now.** Reading view wraps every block in a `div.el-<tag>` (e.g. `div.el-p`), so the old `.markdown-preview-section > p:first-of-type` selector never matched — the drop-cap never appeared in a real vault, only in mockups. Fixed with a selector that finds the first paragraph wrapper regardless of preceding headings, and recolored it to follow the body text (black in light mode, near-white in dark) instead of a fixed accent tint.
+- **Tomato red accent** (`#e0301e`): the interactive color — buttons, toggles, checked tasks, tags, H3 headings. Yellow stays the editorial/masthead accent (rules, dividers, H1/H2 bars).
+- **Bullet dot** in Live Preview (edit mode) is now explicitly black in light mode (was inheriting the blue `--text-accent`), and tomato red in dark mode for visibility.
+- **Dark mode contrast pass**: fixed several elements that were unreadable or invisible in dark mode (italic text, blockquote text, text selection) and re-tuned the accent tint used for on-background text so it keeps solid contrast against the dark palette.
 
 ## Features
 
 - **Typography**: Merriweather for the body, Oswald for headings and the UI.
-- **Editorial accents**: yellow (`#FFE200`) rules under H1, left bar on H2, fuchsia (`#e5006f`) H3, a drop-cap on the first paragraph (colored to match the body text).
-- **Lists**: square yellow bullet markers (reading view), black/fuchsia bullet dot (Live Preview), Oswald blue ordered-list numerals.
+- **Editorial accents**: yellow (`#FFE200`) rules under H1, left bar on H2, tomato red (`#e0301e`) H3, a drop-cap on the first paragraph (colored to match the body text).
+- **Lists**: square yellow bullet markers (reading view), black/tomato red bullet dot (Live Preview), Oswald blue ordered-list numerals.
 - **Blockquotes**: yellow left bar on a soft cream background.
 - **Code & tables**: styled code blocks, yellow header rows, themed frontmatter and callouts.
-- **Material Icons**: the Google Material Icons font is loaded; use `<span class="material-icons">home</span>` in notes and callouts. Sizes (`.mi-sm`/`.mi-lg`/`.mi-xl`) and colors (`.mi-yellow`/`.mi-blue`/`.mi-fuchsia`/`.mi-muted`/`.mi-accent`) are provided.
+- **Material Icons**: the Google Material Icons font is loaded; use `<span class="material-icons">home</span>` in notes and callouts. Sizes (`.mi-sm`/`.mi-lg`/`.mi-xl`) and colors (`.mi-yellow`/`.mi-blue`/`.mi-tomato`/`.mi-muted`/`.mi-accent`) are provided.
 - **Dark mode**: dedicated dark palette, tuned for reading comfort and contrast.
 - **Editor gutter** colors via `--line-number-color` / `--gutter-background` (for the note's line-number gutter).
 
@@ -34,7 +35,7 @@ Copy `manifest.json` and `theme.css` into `<vault>/.obsidian/themes/tbdl/`, then
 
 ![tbdl theme preview — dark (left) / light (right)](screenshot.png)
 
-Real Obsidian captures (not mockups) showing the theme's distinctive elements — headings (including the fuchsia H3), the drop-cap, a task list, an inline tag, a pull-quote, a callout, a table, code and Material Icons, in both dark and light mode.
+Real Obsidian captures (not mockups) showing the theme's distinctive elements — headings (including the H3), the drop-cap, a task list, an inline tag, a pull-quote, a callout, a table, code and Material Icons, in both dark and light mode.
 
 ## Recommended companion: line numbers in code blocks
 
